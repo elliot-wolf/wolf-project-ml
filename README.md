@@ -4,7 +4,7 @@
 - Project aims to predict whether a Boston 311 service request will be fulfilled by its deadline based on 5 main features.
 
 # Reproducibility
-In order to replicate results, the only notebook needed is wolf-modeling.ipynb. wolf-preprocessing.ipynb was used to pull data from Analyze Boston's API (https://data.boston.gov/dataset/311-service-requests) and clean the data, resulting in the dataset boston311_clean.csv.gz. This is the only dataset needed for result reproduction, and it is included in the data folder. Run wolf-modeling.ipynb from the main repo folder. Required packages can be installed using: pip install -r requirements.txt.
+In order to replicate results, the only notebook needed is wolf-modeling.ipynb. wolf-preprocessing.ipynb was used to pull data from Analyze Boston's API (https://data.boston.gov/dataset/311-service-requests) and clean the data, resulting in the dataset boston311_clean.csv.gz. This is the only dataset needed for result reproduction, and it is included in the data folder. Run wolf-modeling.ipynb from the main repo folder. Required packages can be installed using: `pip install -r requirements.txt`.
 
 # Repo Structure
 ```
